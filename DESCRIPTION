@@ -1,0 +1,19 @@
+Package: VCraptoR
+Title: Majoritary sequence reconstruction
+Version: 0.0.0.9000
+Authors@R: 
+    person(given = "Simon",
+           family = "Leonard",
+           role = c("aut", "cre"),
+           email = "simon.leonard@univ-rennes1.fr")
+Description: Majoritary sequence reconstruction.
+License: GPL-3
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.1.0
+Imports: 
+    utils,
+    spgs,
+    ggplot2,
+    scales
